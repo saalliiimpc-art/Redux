@@ -1,6 +1,7 @@
 import { useSelector } from "react-redux";
  function Display (){
     const alldata=useSelector((state)=>state.user);
+    const data2=useSelector((state)=>state.Count)
 
     return (
         <>
@@ -12,6 +13,7 @@ import { useSelector } from "react-redux";
                     <p>Email: {data.email}</p>
                 </div>
             ))}
+            <h1>COUNT:{data2}</h1>
 
         
         </>
