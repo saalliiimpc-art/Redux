@@ -1,5 +1,10 @@
-import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
+import { createAsyncThunk, createSlice,createEntityAdapter } from "@reduxjs/toolkit";
 import axios from "axios"
+
+
+
+
+const usersAdapter=createEntityAdapter()
 
 export const RegUser=createAsyncThunk(
     "users/RegUser",
@@ -14,19 +19,20 @@ export const RegUser=createAsyncThunk(
 
 const registerSlice=createSlice({
     name:"register",
-    initialState:{
-        users:[],
+    initialState:usersAdapter.getInitialState({
+        
         loading:false,
         error:null
-    },
+    }),
     reducers:{},
     extraReducers:(builder)=>{
         builder.addCase(RegUser.pending, (state)=>{
             state.loading =true;
+            state.error =null;
         })
         builder.addCase(RegUser.fulfilled, (state, action)=>{
             state.loading=false;
-            state.users.push(action.payload)
+            usersAdapter.addOne(state, action.payload)
         })
         builder.addCase(RegUser.rejected,(state ,action)=>{
             state.loading=false
@@ -34,5 +40,8 @@ const registerSlice=createSlice({
         })
     }
 })
-
+export const { selectAll: selectAllUsers } =
+    usersAdapter.getSelectors(
+        (state) => state.Register
+    );
 export default registerSlice.reducer;

@@ -2,35 +2,43 @@
   "users": [
     {
       "name": "salim",
-      "email": "saaa@gmailcom",
-      "age": "65",
-      "phone": "122121232",
-      "password": "7989898897879",
-      "id": "_PQI-X3IOq0"
-    },
-    {
-      "name": "ass",
-      "email": "effdfsdf",
+      "email": "nushfa@gmail.com",
       "age": "23",
-      "phone": "123123123",
-      "password": "13221332132",
-      "id": "vUr13_Ff9kM"
+      "phone": "23699874123",
+      "password": "98898998989898.-]\\ki08jui 9'[i",
+      "id": "1Tk3-XIA9j4"
     },
     {
-      "name": "gfdgfd",
-      "email": "fgdgdfg",
-      "age": "98",
-      "phone": "78784841",
-      "password": "312132213213",
-      "id": "eeB9KioQJ3U"
+      "name": "gfgfgfgf",
+      "email": "gfgfg",
+      "age": "65",
+      "phone": "gnbgnbgnbg",
+      "password": "gnbgfnhfghgfhn",
+      "id": "-WHt72amqps"
     },
     {
-      "name": "dsf",
-      "email": "fdsf",
-      "age": "6",
-      "phone": "fcvvfsd",
-      "password": "65356635435",
-      "id": "0_X8xfqF9GI"
+      "name": "hfdsgf",
+      "email": "hjgrhfr",
+      "age": "545",
+      "phone": "1236987745",
+      "password": "1236998742553",
+      "id": "_66rmZ7hMRg"
+    },
+    {
+      "name": "sscss",
+      "email": "dcf fvf",
+      "age": "212",
+      "phone": "0cdc",
+      "password": "0.00.0.0.0",
+      "id": "05LC0ZcfHyE"
+    },
+    {
+      "name": "fdfdfghfdg",
+      "email": "iytrtyrtu445366",
+      "age": "4",
+      "phone": "7898797987",
+      "password": "768787687",
+      "id": "5JLC-P0SGY4"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -1,7 +1,8 @@
 import { useState } from "react";
 
 import { useDispatch,useSelector } from "react-redux";
-import { RegUser } from "../redux/RegisterSlice";
+import { RegUser,selectAllUsers } from "../redux/RegisterSlice";
+
 
 function Reg(){
     const [name,setName]=useState("")
@@ -12,8 +13,9 @@ function Reg(){
 
    
     const dispatch=useDispatch()
+    const users= useSelector(selectAllUsers);
 
-    const {loading, error,users} =useSelector(
+    const {loading, error} =useSelector(
         (state)=>state.Register
     )
 
@@ -40,19 +42,15 @@ function Reg(){
                     await dispatch(RegUser(NewUser)).unwrap();
                     
                     alert("Completed");
-                }catch(error){
-                    alert("Registration Failed")
-                }
-
                     
-                
-                
-                setName("")
-                setEmail("")
-                setAge("")
-                setPhone("")
-                setPassword("")
-    
+                    setName("")
+                    setEmail("")
+                    setAge("")
+                    setPhone("")
+                    setPassword("")
+                }catch(error){
+                    alert(error.message)
+                }
             }
         }
     return (
@@ -97,6 +95,18 @@ function Reg(){
                 {loading && <h2>Registring...</h2>}
                 {error && <h2>{error}</h2>}
                   
+            </div>
+            <div>
+                <h2>Registered Users</h2>
+
+                {users.map((user) => (
+                    <div key={user.id}>
+                        <h3>Name:{user.name}</h3>
+                        <p>Email: {user.email}</p>
+                        <p>Age: {user.age}</p>
+                        <p>Phone: {user.phone}</p>
+                    </div>
+                ))}
             </div>
 
         
