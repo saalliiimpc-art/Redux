@@ -5,7 +5,7 @@
       "email": "nushfa@gmail.com",
       "age": "23",
       "phone": "23699874123",
-      "password": "98898998989898.-]\\ki08jui 9'[i",
+      "password": "98898998989898",
       "id": "1Tk3-XIA9j4"
     },
     {
@@ -39,6 +39,14 @@
       "phone": "7898797987",
       "password": "768787687",
       "id": "5JLC-P0SGY4"
+    },
+    {
+      "name": "rjgor",
+      "email": "kgjrigj",
+      "age": "66565656",
+      "phone": "124578986532",
+      "password": "123465897",
+      "id": "kQeH9AyQzj0"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

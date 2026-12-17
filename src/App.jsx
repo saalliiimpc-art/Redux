@@ -1,18 +1,26 @@
 import { Provider } from "react-redux"
-import Display from "./components/display-data"
+
 import store from "./redux/store"
-import Counter from "./components/counter"
-import UserDeteals from "./components/userdeteals"
-import Reg from "./thunk/Register"
-import Timer from "./components/timer"
+
+// import Reg from "./thunk/Register"
+// import { QueryClient, QueryClientProvider } from "@tanstack/react-query"
+// import DisplayData from "./components/queryDisplay"
+// import Users from "./components/pagination"
+
+const queryClient =new QueryClient()
 function App() {
 
 
   return (
     <>
       <Provider store={store}>
-      <Reg/>
-   
+
+        {/* <QueryClientProvider client={queryClient}>
+
+          <Users />
+
+        </QueryClientProvider> */}
+
       </Provider>
     
     </>
